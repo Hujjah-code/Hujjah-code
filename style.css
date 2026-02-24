@@ -1,0 +1,23 @@
+.container{
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+}
+#name{
+    border: 1px solid rgb(180, 172, 172);
+    border-radius: 30px;
+    width: 430px;
+    height: 25px;
+    font-size: 20px;
+    padding: 12px;
+    color: rgb(196, 192, 192);
+}
+.you{
+    margin-bottom: 35px;
+}
+.button{
+    border: 1px solid blue;
+    border-radius: 22px;
+    width: 130px;
+    height: 45px;
+}
